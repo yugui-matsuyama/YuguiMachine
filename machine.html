@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yugui's Machine</title>
+</head>
+<style>
+    body {
+        background-color: black;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+    main {
+        background-color: darkgray;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        min-width: 300px;
+        height: 500px;
+        padding: 5%;
+        border-radius: 20px;
+    }
+    input,
+    button {
+        margin: 10px;
+        padding: 10px;
+        width: 100%;
+        max-width: 300px;
+    }
+    #resultados {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+</style>
+<body>
+    <h1>Yugui's Machine</h1>
+    <main>
+        <h3>Digite um número decimal:</h3>
+        <input id="demo1" type="text" placeholder="Ex: 42">
+        <button onclick="converter()">Converter</button>
+        <h3>Resultados:</h3>
+        <div id="resultados">
+            <p>Octal:
+            <div id="demo2"></div>
+            </p>
+            <p>Hexadecimal:
+            <div id="demo3"></div>
+            </p>
+            <p>Binário:
+            <div id="demo4"></div>
+            </p>
+            </resultados>
+    </main>
+    <script>
+        function converter() {
+            let decimal = Number(demo1.value);
+
+            demo2.innerHTML = decimal.toString(8);
+            demo3.innerHTML = decimal.toString(16).toLocaleUpperCase();
+            demo4.innerHTML = decimal.toString(2);
+        }
+    </script>
+</body>
+</html>
